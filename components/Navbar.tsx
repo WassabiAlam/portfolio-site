@@ -29,6 +29,7 @@ export default function Navbar() {
             <div className="absolute top-10 right-0 bg-white border border-zinc-200 rounded-lg shadow-xl p-2 w-32 z-50 text-black">
               <Link href="/photography/general" onClick={() => setIsPhotoOpen(false)} className="block p-2 hover:bg-zinc-100 rounded text-sm">General</Link>
               <Link href="/photography/events" onClick={() => setIsPhotoOpen(false)} className="block p-2 hover:bg-zinc-100 rounded text-sm">Events</Link>
+              <Link href="/photography/concerts" onClick={() => setIsPhotoOpen(false)} className="block p-2 hover:bg-zinc-100 rounded text-sm">Concerts</Link>
             </div>
           )}
         </div>
@@ -93,6 +94,13 @@ export default function Navbar() {
                   className="py-1.5 px-4 w-full text-center text-sm font-medium rounded hover:bg-zinc-200 text-zinc-800"
                 >
                   Events
+                </Link>
+                <Link
+                  href="/photography/concerts"
+                  onClick={() => { setIsMobileMenuOpen(false); setIsMobilePhotoOpen(false); }}
+                  className="py-1.5 px-4 w-full text-center text-sm font-medium rounded hover:bg-zinc-200 text-zinc-800"
+                >
+                  Concerts
                 </Link>
               </div>
             )}

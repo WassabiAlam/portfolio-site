@@ -76,12 +76,12 @@ export default function ConcertsPhotography() {
       <h1 className="text-4xl font-light mb-12">Concert Photography</h1>
 
       <div className="mb-16">
-        <h2 className="text-2xl font-light mb-6 text-zinc-200">Vax Concert</h2>
+        <h2 className="text-2xl font-light mb-6 text-zinc-200">Vax Concert (Date TBD)</h2>
         <PhotoGallery photos={vaxConcertPhotos} />
       </div>
 
       <div className="mb-16">
-        <h2 className="text-2xl font-light mb-6 text-zinc-200">DSTRBNZ Concert</h2>
+        <h2 className="text-2xl font-light mb-6 text-zinc-200">DSTRBNZ Concert (Date TBD)</h2>
         <PhotoGallery photos={dstrbnzConcertPhotos} />
       </div>
 
