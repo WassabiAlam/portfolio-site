@@ -54,12 +54,12 @@ export default function Home() {
       </motion.p>
       <motion.div
         initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 0.8 }}
+        animate {{ opacity: 1 }}
+        transition {{ duration: 1, delay: 0.8 }}
         className="mt-12"
       >
         <Link
-          href="/photography/general"
+          href="/photography/concerts"
           className="text-sm uppercase tracking-widest border border-white px-6 py-3 rounded-full text-white hover:bg-white hover:text-black transition-colors !text-white"
         >
           View Work

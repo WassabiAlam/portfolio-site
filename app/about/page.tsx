@@ -24,7 +24,7 @@ export default function AboutPage() {
             I enjoy combining creativity and technical skills to create immersive digital experiences that feel cinematic, polished, modern, and emotionally engaging.
           </p>
           <p>
-            Currently, I serve as a <strong>Social Media Executive for UTMHOSA</strong>, where I manage digital presence, create content, and drive engagement.
+            Currently, I serve as a <strong>social media associate for UTM Marketing</strong>, where I manage digital presence, create content, and drive engagement.
             This role allows me to blend my technical media skills with strategic communication to build a community around the club.
           </p>
           <p>
