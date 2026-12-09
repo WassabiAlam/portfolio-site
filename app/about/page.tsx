@@ -26,6 +26,7 @@ export default function AboutPage() {
           <p>
             Currently, I serve as a <strong>social media associate for UTM Marketing</strong>, where I manage digital presence, create content, and drive engagement.
             This role allows me to blend my technical media skills with strategic communication to build a community around the club.
+            As part of UTM Marketing, I help shape the university's digital voice across platforms, crafting campaigns that resonate with current and prospective students.
           </p>
           <p>
             Over the past few years, I’ve worked on photography collections, cinematic videos, portfolio websites, and digital marketing projects.

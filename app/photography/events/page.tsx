@@ -4,16 +4,23 @@ import { motion } from "framer-motion";
 import PhotoGallery from "../components/PhotoGallery";
 
 const firstClassFestPhotos = [
-  { src: "/assets/photography/events/JEF06265_graded.jpg", alt: "FirstClassFest Merch Pop-Up photo 1" },
-  { src: "/assets/photography/events/JEF06273_graded.jpg", alt: "FirstClassFest Merch Pop-Up photo 2" },
-  { src: "/assets/photography/events/JEF06294_graded.jpg", alt: "FirstClassFest Merch Pop-Up photo 3" },
-  { src: "/assets/photography/events/JEF06296_graded.jpg", alt: "FirstClassFest Merch Pop-Up photo 4" },
-  { src: "/assets/photography/events/JEF06308_graded.jpg", alt: "FirstClassFest Merch Pop-Up photo 5" },
-  { src: "/assets/photography/events/JEF06314_graded.JPG", alt: "FirstClassFest Merch Pop-Up photo 6" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-01.jpg", alt: "FirstClassFest Merch Pop-Up photo 1" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-02.jpg", alt: "FirstClassFest Merch Pop-Up photo 2" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-03.jpg", alt: "FirstClassFest Merch Pop-Up photo 3" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-04.jpg", alt: "FirstClassFest Merch Pop-Up photo 4" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-05.jpg", alt: "FirstClassFest Merch Pop-Up photo 5" },
+  { src: "/assets/photography/events/firstclassfest-merch-popup-06.jpg", alt: "FirstClassFest Merch Pop-Up photo 6" },
 ];
 
 const utmPhotos = [
-  // TODO: add photos for UTM Beyond the Cycle (11/23)
+  { src: "/assets/photography/events/utm-beyond-cycle-01.jpg", alt: "UTM Beyond the Cycle (11/23) photo 1" },
+  { src: "/assets/photography/events/utm-beyond-cycle-02.jpg", alt: "UTM Beyond the Cycle (11/23) photo 2" },
+  { src: "/assets/photography/events/utm-beyond-cycle-03.jpg", alt: "UTM Beyond the Cycle (11/23) photo 3" },
+  { src: "/assets/photography/events/utm-beyond-cycle-04.jpg", alt: "UTM Beyond the Cycle (11/23) photo 4" },
+  { src: "/assets/photography/events/utm-beyond-cycle-05.jpg", alt: "UTM Beyond the Cycle (11/23) photo 5" },
+  { src: "/assets/photography/events/utm-beyond-cycle-06.jpg", alt: "UTM Beyond the Cycle (11/23) photo 6" },
+  { src: "/assets/photography/events/utm-beyond-cycle-07.jpg", alt: "UTM Beyond the Cycle (11/23) photo 7" },
+  { src: "/assets/photography/events/utm-beyond-cycle-08.jpg", alt: "UTM Beyond the Cycle (11/23) photo 8" },
 ];
 
 export default function EventPhotography() {

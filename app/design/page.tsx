@@ -7,7 +7,7 @@ const designs = [
   { src: "/assets/design/nilcire-poster-01.jpg", alt: "Nilcire Poster" },
   { src: "/assets/design/stand-around-poster-01.jpg", alt: "Stand Around Poster" },
   { src: "/assets/design/vax-concert-poster-01.jpg", alt: "Vax Concert Poster" },
-  { src: "/assets/design/Riovaz-Poster.jpg", alt: "Riovaz Poster" },
+  { src: "/assets/design/riovaz-poster-01.jpg", alt: "Riovaz Poster" },
 ];
 
 export default function DesignGallery() {

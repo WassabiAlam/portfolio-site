@@ -4,16 +4,16 @@ import { motion } from "framer-motion";
 import PhotoGallery from "../components/PhotoGallery";
 
 const generalPhotos = [
-  { src: "/assets/photography/general/general_1.JPG", alt: "General photo 1" },
-  { src: "/assets/photography/general/general_2.JPG", alt: "General photo 2" },
-  { src: "/assets/photography/general/general_3.JPG", alt: "General photo 3" },
-  { src: "/assets/photography/general/general_4.JPG", alt: "General photo 4" },
-  { src: "/assets/photography/general/general_5.JPG", alt: "General photo 5" },
-  { src: "/assets/photography/general/general_6.JPG", alt: "General photo 6" },
-  { src: "/assets/photography/general/general_7.JPG", alt: "General photo 7" },
-  { src: "/assets/photography/general/general-8.jpg", alt: "General photo 8" },
-  { src: "/assets/photography/general/general-9.jpg", alt: "General photo 9" },
-  { src: "/assets/photography/general/general-10.jpg", alt: "General photo 10" },
+  { src: "/assets/photography/general/general-photo-01.jpg", alt: "General photo 1" },
+  { src: "/assets/photography/general/general-photo-02.jpg", alt: "General photo 2" },
+  { src: "/assets/photography/general/general-photo-03.jpg", alt: "General photo 3" },
+  { src: "/assets/photography/general/general-photo-04.jpg", alt: "General photo 4" },
+  { src: "/assets/photography/general/general-photo-05.jpg", alt: "General photo 5" },
+  { src: "/assets/photography/general/general-photo-06.jpg", alt: "General photo 6" },
+  { src: "/assets/photography/general/general-photo-07.jpg", alt: "General photo 7" },
+  { src: "/assets/photography/general/general-photo-08.jpg", alt: "General photo 8" },
+  { src: "/assets/photography/general/general-photo-09.jpg", alt: "General photo 9" },
+  { src: "/assets/photography/general/general-photo-10.jpg", alt: "General photo 10" },
 ];
 
 export default function GeneralPhotography() {

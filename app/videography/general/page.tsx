@@ -3,13 +3,13 @@ import VideoGallery from "../components/VideoGallery";
 
 export default function General() {
   const videos = [
-    { src: "/assets/videography/general/video-1.mp4" },
-    { src: "/assets/videography/general/video-2.mp4" },
-    { src: "/assets/videography/general/video-3.mp4" },
-    { src: "/assets/videography/general/video-4.mp4" },
-    { src: "/assets/videography/general/video-5.mp4" },
-    { src: "/assets/videography/general/video-6.mp4" },
-    { src: "/assets/videography/general/video-7.mp4" },
+    { src: "/assets/videography/general/general-videography-01.mp4" },
+    { src: "/assets/videography/general/general-videography-02.mp4" },
+    { src: "/assets/videography/general/general-videography-03.mp4" },
+    { src: "/assets/videography/general/general-videography-04.mp4" },
+    { src: "/assets/videography/general/general-videography-05.mp4" },
+    { src: "/assets/videography/general/general-videography-06.mp4" },
+    { src: "/assets/videography/general/general-videography-07.mp4" },
   ];
 
   return (
